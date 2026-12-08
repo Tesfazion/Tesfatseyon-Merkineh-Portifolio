@@ -44,6 +44,10 @@ export default function Contact() {
       icon: "phone", label: "Phone / WhatsApp", value: profile.phone,
       href: `tel:${profile.phone.replace(/\s/g, "")}`,
     },
+    {
+      icon: "phone", label: "Phone / WhatsApp (alt)", value: profile.phone2,
+      href: `tel:${profile.phone2.replace(/\s/g, "")}`,
+    },
   ];
 
   const onChange = (e) => {

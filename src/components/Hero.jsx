@@ -76,7 +76,7 @@ export default function Hero() {
           <>
             <div className="hero-profile-card">
               <picture className="hero-profile-photo">
-                <source srcSet="/me.webp" type="image/webp" />
+                <source srcSet="/me.png" type="image/png" />
                 <img
                   src={profile.photo}
                   alt={`${profile.name}, software engineer`}
@@ -92,6 +92,9 @@ export default function Hero() {
                   <li>React · Next.js</li>
                   <li>TypeScript · Node.js</li>
                 </ul>
+                <p className="hero-profile-now">
+                  <span aria-hidden="true">●</span> Currently building: LeadForge AI
+                </p>
               </div>
             </div>
           </>

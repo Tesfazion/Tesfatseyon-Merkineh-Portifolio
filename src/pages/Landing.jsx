@@ -189,9 +189,9 @@ export default function Landing() {
 
           <figure className="landing-portrait">
             <picture>
-              <source srcSet="/me.webp" type="image/webp" />
+              <source srcSet="/me.png" type="image/png" />
               <img
-                src="/me.jpg"
+                src={profile.photo}
                 alt={`${profile.name}, ${profile.role}`}
                 width="600"
                 height="600"

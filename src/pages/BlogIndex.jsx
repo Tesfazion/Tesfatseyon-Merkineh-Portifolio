@@ -11,6 +11,7 @@ import { useMemo } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { getAllPosts, getAllTags, readingTime } from "../lib/blog";
 import { site } from "../config";
+import { PortfolioProvider } from "../PortfolioProvider";
 import Seo from "../components/Seo";
 import { breadcrumbSchema } from "../lib/schema";
 import Navbar from "../components/Navbar";
@@ -47,10 +48,10 @@ export default function BlogIndex() {
   const [featured, ...rest] = visible;
 
   return (
-    <>
+    <PortfolioProvider modeKey="web">
       <Seo
         title={activeTag === "All" ? `Blog — ${site.seo.title}` : `${activeTag} — Blog`}
-        description="Essays on web development, short-form video editing, and building honest client work — from Tesfatseyon Merkinh."
+        description="Essays on web development, short-form video editing, and building honest client work — from Tesfatseyon Merkineh."
         path="/blog"
         jsonLd={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -145,6 +146,6 @@ export default function BlogIndex() {
 
       <Footer />
       <FabControls />
-    </>
+    </PortfolioProvider>
   );
 }

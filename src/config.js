@@ -7,7 +7,7 @@ export const site = {
   url:         "https://tesfatseyon.dev",
   themeColor:  "#fbfaf6",
   seo: {
-    title: "Tesfatseyon Merkinh — Software Engineer",
+    title: "Tesfatseyon Merkineh — Software Engineer",
     description:
       "Software engineer building full-stack web products with React, TypeScript, Node.js and PostgreSQL. Explore selected projects, engineering case studies and source code.",
   },
@@ -15,16 +15,17 @@ export const site = {
 
 // ── Profile ────────────────────────────────────────────────
 export const profile = {
-  name:         "Tesfatseyon Merkinh",
+  name:         "Tesfatseyon Merkineh",
   firstName:    "Tesfatseyon",
   brand:        "Tesfatseyon",
   initials:     "TM",
-  photo:        "/me.jpg",
+  photo:        "/me.png",
   role:         "Software Engineer",
   disciplines:  "Software engineer & founder",
   location:     "Wolaita-Sodo, South Ethiopia",
   email:        "tesfatseyon16@gmail.com",
   phone:        "+251983708869",
+  phone2:       "+251959030794",
   availability: "Available for freelance & full-time",
   github:       "https://github.com/Tesfazion",
   linkedin:     "https://www.linkedin.com/in/tesfatseyon-merkinh-becho-a38626402",
@@ -102,7 +103,7 @@ export const modes = {
     resumeUrl:  "/CV-Tesfatseyon-Web-Developer.pdf",
     resumeName: "CV-Tesfatseyon-Web-Developer.pdf",
     seo: {
-      title: "Software Engineer — Tesfatseyon Merkinh",
+      title: "Software Engineer — Tesfatseyon Merkineh",
       description:
         "Software engineer building full-stack web products with React, Next.js, TypeScript, Node.js and PostgreSQL. Explore selected projects, case studies and source code.",
     },
@@ -207,6 +208,7 @@ export const modes = {
         featured: true,
         category: "AI & SaaS",
         title:    "VisionSpeak AI",
+        cover:    "/work/visionspeak-ai.svg",
         desc:     "A browser-based speaking-practice coach that analyzes camera and microphone signals on-device, then stores practice reports through a Next.js and PostgreSQL backend. Its scores are coaching heuristics, not validated measures of speaking ability.",
         tags:     ["Next.js", "TypeScript", "MediaPipe", "PostgreSQL"],
         gradient: ["#6366f1", "#22d3ee"],
@@ -242,6 +244,7 @@ export const modes = {
         featured: true,
         category: "AI & SaaS",
         title:    "LeadForge AI",
+        cover:    "/work/leadforge-ai.svg",
         desc:     "An in-development lead-management workspace for prospect discovery, human-reviewed outreach, conversation workflows, and website delivery. Some provider-dependent workflows are not active yet.",
         tags:     ["Next.js", "Node.js", "Supabase", "AI workflows"],
         gradient: ["#6366f1", "#818cf8"],
@@ -308,7 +311,7 @@ export const modes = {
     resumeUrl:  "/CV_Tesfatseyon_VideoEditor.pdf",
     resumeName: "CV_Tesfatseyon_VideoEditor.pdf",
     seo: {
-      title: "Video Editor — Tesfatseyon Merkinh",
+      title: "Video Editor — Tesfatseyon Merkineh",
       description:
         "Short-form video editor for TikTok, Instagram Reels, and YouTube Shorts. Hook writing, tight pacing, captions, sound design, and colour grading in CapCut and DaVinci Resolve.",
     },

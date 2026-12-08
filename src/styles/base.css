@@ -104,6 +104,15 @@ textarea:focus-visible,
   border-radius: var(--r-xs);
 }
 
+/* Headings get focused programmatically only (route announcement for
+   screen readers). They are never keyboard-navigable targets, so the
+   focus ring on them is pure noise — a stray rectangle around the h1. */
+h1[tabindex]:focus,
+h2[tabindex]:focus,
+h3[tabindex]:focus {
+  outline: none;
+}
+
 /* -- Display type ------------------------------------------- */
 h1,
 h2,

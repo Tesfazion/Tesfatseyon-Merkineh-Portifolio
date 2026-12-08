@@ -11,6 +11,7 @@ import {
   getPostBySlug, getPostContent, getPostNeighbours, readingTime, renderMarkdown,
 } from "../lib/blog";
 import { site, profile } from "../config";
+import { PortfolioProvider } from "../PortfolioProvider";
 import Seo from "../components/Seo";
 import { blogPostingSchema } from "../lib/schema";
 import Navbar from "../components/Navbar";
@@ -103,13 +104,13 @@ export default function BlogPost() {
        nothing. */
   }, [slug, content]);
 
-  if (!post) return <Navigate to="/blog" replace />;
+  if (!post) return <PortfolioProvider modeKey="web"><Navigate to="/blog" replace /></PortfolioProvider>;
 
   const description = post.excerpt || site.seo.description;
   const { prev, next } = getPostNeighbours(slug);
 
   return (
-    <>
+    <PortfolioProvider modeKey="web">
       <Seo
         title={`${post.title} — Blog`}
         description={description}
@@ -229,6 +230,6 @@ export default function BlogPost() {
 
       <Footer />
       <FabControls />
-    </>
+    </PortfolioProvider>
   );
 }

@@ -1,202 +1,147 @@
-# Tesfatseyon Merkinh | Portfolio
+# Tesfatseyon Merkineh | Software Engineer & Founder
 
-<div align="center">
+Full-stack web developer and short-form video editor building production-ready digital products for clients worldwide.
 
-[![Live Site](https://img.shields.io/badge/Live-Site-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://tesfatseyon.dev)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev)
-[![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
-[![Build](https://img.shields.io/badge/Build-Production-22C55E?style=for-the-badge)](https://tesfatseyon.dev)
+[![Live Site](https://img.shields.io/badge/Live%20Site-tesfatseyon.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://tesfatseyon.dev)
+[![React 19](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev)
+[![Vite 7](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
+[![React Router 7](https://img.shields.io/badge/React%20Router-7-ca4245?style=for-the-badge&logo=reactrouter&logoColor=white)](https://reactrouter.dev)
+[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-</div>
+## About Me
 
-Software engineer and product-minded builder focused on creating fast, thoughtful digital products. This portfolio highlights my work across web development, product execution, and content-driven storytelling, with a clear emphasis on practical impact and modern engineering.
+I am Tesfatseyon Merkineh, a software engineer and founder based in Wolaita-Sodo, Ethiopia. I build full-stack web products with React, TypeScript, Node.js, and PostgreSQL, and I edit short-form video for TikTok, Instagram Reels, and YouTube Shorts. As founder of Sunshine Tech Solution, I deliver web design, software development, IT infrastructure, IoT, and cybersecurity services to local and international clients. Available for freelance and full-time remote work.
 
-Live site: https://tesfatseyon.dev
+## Skills
 
-## Overview
+**Web Development:** React 19, TypeScript, Next.js, Node.js, PostgreSQL, Supabase, Express, WebSockets  
+**Video Editing:** CapCut, DaVinci Resolve, Premiere Pro, After Effects, Photoshop, Audition  
+**Engineering:** Responsive UI, accessibility, SEO, performance optimization, CI/CD, automated testing, design systems
 
-I built this portfolio to present a strong technical and product identity across two complementary disciplines:
+## Projects
 
-- Full-stack web development
-- Video editing and content production
+**VisionSpeak AI** — Browser-side speaking-practice coach that analyzes camera and microphone signals on-device and reports results through a Next.js and PostgreSQL backend.
 
-The result is a single platform that communicates both engineering depth and creative execution, while staying lightweight, accessible, and easy to maintain.
+**LeadForge AI** — Lead-management workspace for prospect discovery, outreach, and conversation workflows, built with Next.js, Node.js, and Supabase.
 
-## What this project includes
+**NetVisor Suite** — Network operations application for infrastructure inventory, IP/VLAN management, monitoring, and team access, with an OpenAPI specification and WebSocket live updates.
 
-- Product-style portfolio experience with strong positioning
-- Two professional modes: web development and video editing
-- Clean navigation, polished layout, and strong visual consistency
-- Searchable command palette for content discovery
-- Detailed case studies with structured outcomes and implementation context
-- Markdown-based blog with generated metadata and feed support
-- SEO-focused structure and schema-ready pages
-- Downloadable CV/resume assets
-- Responsive, accessible, and performance-conscious front-end
+**Hospital Management System** — Patient, staff, appointment, and medical-record dashboard built around a normalized patient record as the single source of truth, with booking-time conflict checks.
 
-## Tech Stack
+Each project links to its source repository and, where available, its live deployment.
 
-| Layer | Technology |
-| --- | --- |
-| Frontend | React 19 |
-| Build Tool | Vite |
-| Routing | React Router |
-| Styling | Custom CSS with design tokens |
-| Content | Markdown + structured JS content |
-| Linting | Oxlint |
-| Deployment | Vercel |
+## Features
 
-## Project Structure
+- Dual-discipline portfolio: software engineering and video editing
+- Responsive, mobile-first layout across desktop, tablet, and phone
+- Multi-language support including right-to-left (RTL) Arabic
+- Case studies with problem, approach, outcome, and evidence links
+- Searchable command palette (⌘K) for content discovery
+- Markdown blog with generated metadata and RSS feed
+- Production security headers and SEO schema (JSON-LD, Open Graph, sitemap)
+- Lazy-loaded routes with vendor chunking for fast first paint
+- Build-time validation for content integrity
 
-```text
-portfolio/
-├── index.html
-├── package.json
-├── vite.config.js
-├── vercel.json
-├── build/
-│   └── seo-feed.js
-├── public/
-│   ├── CV-Tesfatseyon-Web-Developer.pdf
-│   ├── CV_Tesfatseyon_VideoEditor.pdf
-│   ├── favicon.svg
-│   ├── manifest.webmanifest
-│   ├── robots.txt
-│   └── backgrounds/
-├── build/
-│   └── seo-feed.js
-├── tools/
-│   ├── build_post_index.mjs
-│   ├── build_resumes.py
-│   ├── check_posts.mjs
-│   ├── check_studies.mjs
-│   ├── check_tokens.mjs
-│   ├── dump_pdf.py
-│   ├── make_icons.py
-│   └── read_cv.py
-├── src/
-│   ├── App.jsx
-│   ├── components/
-│   ├── config.js
-│   ├── content/
-│   ├── hooks.js
-│   ├── lib/
-│   ├── main.jsx
-│   ├── pages/
-│   ├── styles/
-│   └── index.css
-└── README.md
-```
+## Live Demo
 
-## Getting Started
+- **Website:** https://tesfatseyon.dev
+- **Web portfolio:** https://tesfatseyon.dev/web
+- **Video portfolio:** https://tesfatseyon.dev/video
+
+## Installation
 
 ### Requirements
 
 - Node.js 20+
 - npm
 
-### Install and run
+### Setup
 
 ```bash
-npm install
+git clone https://github.com/Tesfazion/Tesfatseyon-Merkineh-Portifolio.git
+cd Tesfatseyon-Merkineh-Portifolio/portfolio
+npm ci
 npm run dev
 ```
 
-Then open:
+Open http://localhost:5173
 
-```text
-http://localhost:5173
+## Usage
+
+- Switch between software engineering and video editing modes from the header
+- Open project case studies from the work grid to review scope, stack, and outcomes
+- Read blog posts at /blog and filter by topic
+- Download CV/résumé PDFs from the résumé section
+- Contact via Telegram, email, or phone
+
+## Project Structure
+
 ```
-
-### Common commands
-
-```bash
-npm run dev       # run the app locally
-npm run build     # create a production build
-npm run preview   # preview the production build
-npm run lint      # run lint checks
-npm run check     # validate content and build assumptions
+portfolio/
+├── index.html
+├── package.json
+├── vite.config.js
+├── vercel.json
+├── public/
+│   ├── CV-Tesfatseyon-Web-Developer.pdf
+│   ├── CV_Tesfatseyon_VideoEditor.pdf
+│   ├── favicon.svg
+│   └── backgrounds/
+├── tools/
+│   ├── build_post_index.mjs
+│   ├── check_posts.mjs
+│   ├── check_studies.mjs
+│   ├── check_tokens.mjs
+│   └── read_cv.py
+└── src/
+    ├── App.jsx
+    ├── components/
+    ├── config.js
+    ├── content/
+    ├── hooks.js
+    ├── lib/
+    ├── main.jsx
+    ├── pages/
+    └── styles/
 ```
 
 ## Architecture
 
-The codebase is structured around maintainability and product clarity:
+Single-page React application built with Vite. Routes are lazy-loaded so the landing page ships without portfolio, blog, or 404 code. Identity, projects, and navigation live in `src/config.js`; long-form case studies live in `src/content/case-studies.js` and load into the project modal on demand. Blog posts are bundled per-post through `import.meta.glob`, with metadata committed in `src/content/posts.index.json` so visitors never download every post body. Build-time checks (`check_tokens`, `check_posts`, `check_studies`) fail the build on drift or missing references.
 
-- `src/config.js` centralizes the main content and portfolio configuration.
-- `src/content/case-studies.js` holds deeper project narratives and outcomes.
-- `src/content/posts/` contains the Markdown-based blog content.
-- `public/` stores generated assets, resumes, and static files.
-- `tools/` contains automation for content validation and generated outputs.
+## Performance & Security
 
-This separation keeps the site fast, modular, and easy to evolve as the work grows.
+- Immutable asset caching (`max-age=31536000`, immutable)
+- Strict Content Security Policy; no inline scripts except styles
+- `X-Content-Type-Options: nosniff`, `Strict-Transport-Security`, `frame-ancestors: none`
+- Link targets validated against an explicit protocol allowlist
+- User-generated content escaped before HTML injection
 
-## Blog workflow
+## Accessibility
 
-Posts are written in Markdown with frontmatter, for example:
-
-```md
----
-title: My Post Title
-date: 2026-09-28
-tags: [React, Performance]
-excerpt: A short summary used in the archive and feed.
----
-```
-
-After creating or editing a post, regenerate the index:
-
-```bash
-node tools/build_post_index.mjs
-```
-
-## Quality and automation checks
-
-```bash
-python tools/build_resumes.py      # regenerate resume PDFs
-python tools/make_icons.py        # regenerate icon assets
-python tools/read_cv.py           # inspect source CV content
-node tools/build_post_index.mjs   # rebuild blog metadata
-npm run check                     # run project validation checks
-npm run check:tokens              # verify syntax highlighting contract
-npm run check:content             # validate content references and integrity
-```
-
-## Deployment
-
-This project is configured for Vercel deployment.
-
-### Recommended setup
-
-1. Push the repository to GitHub.
-2. Import the project into Vercel.
-3. Keep **Root Directory** at the repository root; it contains `package.json`
-   and `vercel.json`.
-4. Vercel uses `npm ci` and the build/output settings in `vercel.json`.
-
-The app includes SPA routing and the necessary production security headers through `vercel.json`.
-
-No environment variables are required. If you add secrets later, configure
-them in Vercel's project settings instead of committing them; local `.env`
-files are ignored by Git.
-
-## Accessibility and performance
-
-This portfolio was built with a product mindset and engineering discipline:
-
-- accessible structure and interaction patterns
-- reduced-motion support
-- performance-conscious asset strategy
-- maintainable CSS system and reusable patterns
-- structured metadata and SEO-friendly architecture
+- Skip links and landmark regions
+- Focus-trapped modals and navigation drawer
+- Route announcements for screen readers
+- Reduced-motion support
+- Semantic HTML throughout
 
 ## Contact
 
 For work, collaboration, or product opportunities:
 
-- Website: https://tesfatseyon.dev
-- Web portfolio: https://tesfatseyon.dev/web
-- Video portfolio: https://tesfatseyon.dev/video
+- **Email:** tesfatseyon16@gmail.com
+- **Telegram:** https://t.me/Zizo1616
+- **Phone:** +251983708869, +251959030794
+- **LinkedIn:** https://www.linkedin.com/in/tesfatseyon-merkinh-becho-a38626402
+- **GitHub:** https://github.com/Tesfazion
+- **Instagram:** https://www.instagram.com/nani161669/
+- **X:** https://x.com/tesfatseyo35302
+
+## Contributing
+
+This is a personal portfolio. Issues and suggestions are welcome via GitHub Issues. Please open an issue before submitting a pull request.
 
 ## License
 
-This project is intended for personal portfolio use and is not meant for public redistribution without permission.
+MIT License. Copyright (c) 2026 Tesfatseyon Merkineh.

@@ -216,7 +216,7 @@ S = styles(WEB_ACCENT)
 
 def header(role, accent):
     rows = [
-        [Paragraph("Tesfatseyon Merkinh", S["name"])],
+        [Paragraph("Tesfatseyon Merkineh", S["name"])],
         [Paragraph(role, S["role"])],
         [Paragraph(" &nbsp;&bull;&nbsp; ".join(
             f"<link href='mailto:{v}' color='#4a5262'><u>{v}</u></link>" if "@" in v
@@ -269,8 +269,8 @@ def build(path, role, profile, skills, experience, hobbies=None, accent=WEB_ACCE
         path, pagesize=A4,
         leftMargin=17 * mm, rightMargin=17 * mm,
         topMargin=14 * mm, bottomMargin=13 * mm,
-        title=f"Tesfatseyon Merkinh - {role} Resume",
-        author="Tesfatseyon Merkinh",
+        title=f"Tesfatseyon Merkineh - {role} Resume",
+        author="Tesfatseyon Merkineh",
         subject=f"{role} resume",
     )
     frame = Frame(

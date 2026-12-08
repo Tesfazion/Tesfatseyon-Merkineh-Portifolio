@@ -36,7 +36,7 @@ export default function Projects() {
         <Reveal className="sec-head">
           <span className="kicker"><i>01</i> Selected work</span>
           <h2 className="sec-title">
-            Work you can <em>check</em>
+            Work you can <em>check out</em>
           </h2>
           <p className="sec-sub">{mode.workNote}</p>
         </Reveal>
